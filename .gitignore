@@ -1,0 +1,13 @@
+# 忽略编译生成的 build 文件夹
+build/
+
+# 忽略 Mac 系统垃圾
+.DS_Store
+._*
+
+# 忽略 VS Code 配置（可选）
+.vscode/
+
+# 忽略 Python 缓存（如果有）
+__pycache__/
+*.pyc
